@@ -2,6 +2,8 @@
 
 The first part of ContentStudio, a set of three services for small-business marketing. It turns a topic into a finished reel, carousel or story: it writes the script, records the voice, draws the pictures, renders the video, writes the captions, and puts everything into a folder that the social poster picks up.
 
+The other two: the [social poster](https://github.com/p-j-code/contentstudio-poster), which publishes it, and the [outreach agent](https://github.com/p-j-code/contentstudio-outreach), which links new leads to posts.
+
 The sample setup is a made-up company, "Acme", selling software to independent bakeries in Pune. All names, prices and texts in this repository are invented.
 
 > **It is safe to clone and run.** As shipped it uses canned AI answers and placeholder pictures, calls no outside service, and needs no paid account. It never publishes anything by itself: the social poster does that.
