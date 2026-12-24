@@ -1,0 +1,36 @@
+name: CI
+
+permissions:
+  contents: read
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+concurrency:
+  group: ci-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      AI_PROVIDER_MODE: mock
+      CHROME_NO_SANDBOX: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .node-version
+          cache: npm
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg zip unzip
+      - run: npm ci
+      - run: npm run typecheck
+      - run: npm run lint
+      # Two of the tests render a carousel and a reel with Chrome and ffmpeg.
+      - run: npm test
+      # Reported, not enforced: a newly published advisory should not block unrelated changes.
+      - run: npm audit
+        continue-on-error: true

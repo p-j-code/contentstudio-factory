@@ -1,0 +1,39 @@
+{
+  "name": "contentstudio-factory",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Content factory for ContentStudio: turns a topic into a finished reel, carousel or story, ready for the social poster.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "make": "tsx src/cli/make.ts",
+    "start": "tsx src/main.ts",
+    "dev": "tsx watch src/main.ts",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint .",
+    "test": "LOG_LEVEL=silent node --import tsx --test \"src/**/*.test.ts\"",
+    "assets:audio": "tsx scripts/generate-audio.ts"
+  },
+  "dependencies": {
+    "@fontsource/anton": "^5.2.0",
+    "@fontsource/inter": "^5.2.0",
+    "better-sqlite3": "^13.2.0",
+    "bullmq": "^6.9.1",
+    "ioredis": "^6.2.0",
+    "puppeteer": "^26.3.0",
+    "sharp": "^0.35.6",
+    "zod": "^4.0.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.0",
+    "@types/better-sqlite3": "^9.6.0",
+    "@types/node": "^22.0.0",
+    "eslint": "^10.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "~5.9.0",
+    "typescript-eslint": "^8.65.0"
+  }
+}

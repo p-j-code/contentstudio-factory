@@ -1,0 +1,34 @@
+{
+  "id": "acme",
+  "name": "Acme",
+  "industry": "software for independent bakeries",
+  "language": "en",
+  "persona": {
+    "description": "order, stock and billing software for small bakeries",
+    "audience": "owners of independent bakeries in Pune",
+    "positioning": "Teach something useful about running a bakery first. Acme sells software, not bread, so never write as if Acme were a bakery.",
+    "ctaGuidance": "End with one clear ask for a bakery owner, for example: \"Run your bakery on Acme\". Never invent a price or a discount."
+  },
+  "pillars": ["education", "operations", "customer-stories"],
+  "hashtags": ["#acme", "#bakerybusiness", "#punebakers", "#homebaker", "#bakerytips"],
+  "theme": {
+    "primary": "#14323A",
+    "accent": "#F2A65A",
+    "ink": "#12201F",
+    "paper": "#FBF6EE",
+    "fontHead": "Inter",
+    "fontBody": "Inter",
+    "fontCaption": "Anton",
+    "captionStyle": "bold",
+    "imageHint": "bakery"
+  },
+  "branding": {
+    "header": "Acme",
+    "footer": "acme.example"
+  },
+  "voice": {
+    "voiceId": "en-IN-NeerjaNeural",
+    "byLanguage": { "hi": "hi-IN-SwaraNeural" }
+  },
+  "music": "warm"
+}

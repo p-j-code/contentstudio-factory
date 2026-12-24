@@ -1,0 +1,16 @@
+node_modules/
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# Local state and generated content
+/data/
+/output/
+/content/
+
+*.log
+.DS_Store
+.vscode/
+.idea/
